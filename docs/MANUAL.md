@@ -1,65 +1,65 @@
-# RUN4 FIELD für OP-1 Field
+# RUN4 FIELD for OP-1 Field
 
-RUN4 FIELD v4 macht das OP-1 Field zum USB-MIDI-Controller für RUN4 auf dem iPhone oder iPad. Die App liefert Seiten, Parameterwerte und Transportstatus. Am Field steuerst du diese mit den vier Reglern, den Funktionstasten und dem Keyboard. Die Bilder stammen aus dem OP-1-Field-Emulator mit RUN4-Testdaten.
+RUN4 FIELD turns the OP-1 Field into a USB-MIDI controller for RUN4 on iPhone or iPad. The app supplies pages, parameter values, and transport status. Control them with the four encoders, function buttons, and keyboard. The screenshots show the OP-1 Field emulator running with RUN4 test data.
 
-![RUN4 FIELD mit Tape-Wellenform, Loop, Pegeln und vier Parameterfeldern](images/tape.png)
+![RUN4 FIELD showing a Tape waveform, loop, levels, and four parameter slots](images/tape.png)
 
-## Installieren über Open Field
+## Install through Open Field
 
-Du brauchst ein OP-1 Field mit OS **1.7.3**, installiertem **Open Field**, ein USB-Datenkabel und RUN4 mit Controller-Unterstützung auf iPhone oder iPad. RUN4 FIELD v4 wurde mit **Open Field 0.31 / Base 49** und dem Display-Profil **1.7** im Emulator geprüft. Falls Open Field fehlt, beginne mit dessen Installationsanleitung. [Open-Field-Anleitung](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
+You need an OP-1 Field on OS **1.7.3** with **Open Field** installed, a USB data cable, and RUN4 with controller support on iPhone or iPad. RUN4 FIELD was tested in the emulator with **Open Field 0.31 / Base 49** and display profile **1.7**. For a first-time Open Field installation, follow the project guide. [Open Field guide](https://github.com/LaP0573/open-field/blob/main/docs/guide.md)
 
-1. Lade [RUN4-FIELD-v4.zip](https://github.com/ha1dcre/run4-field/releases/latest/download/RUN4-FIELD-v4.zip) herunter und entpacke es. Für den Installer brauchst du die Datei `RUN4 FIELD.pack`.
-2. Starte das OP-1 Field normal und verbinde es per USB-Datenkabel mit dem Computer.
-3. Öffne den [Open-Field-Installer](https://lap0573.github.io/open-field/) in Chrome. Wähle **Connect** und füge über **+** `RUN4 FIELD.pack` hinzu.
-4. Sende die Änderungen, bestätige mit **T1** am Field und warte den Neustart ab. Ein vorhandenes RUN4-FIELD-Pack wird beim Update ersetzt.
+1. Download [RUN4 FIELD](https://github.com/ha1dcre/run4-field/releases/latest/download/RUN4-FIELD.zip) and extract `RUN4 FIELD.pack`.
+2. Turn on the OP-1 Field normally and connect it to your computer with a USB data cable.
+3. In Chrome, open the installer. Click **Connect**, then use **+** to add `RUN4 FIELD.pack`. [Open Field installer](https://lap0573.github.io/open-field/)
+4. Send the changes, confirm with **T1** on the OP-1 Field, and wait for it to restart. The installer replaces any previous RUN4 FIELD pack.
 
-## Mit der App verbinden
+## Connect to RUN4
 
-1. Schließe das OP-1 Field per USB-Datenkabel an das iPhone oder iPad an und öffne RUN4. Das Field muss als USB-MIDI-Gerät verbunden sein.
-2. Drücke am Field **Shift + Drop**. Während des Verbindungsaufbaus kann `PAIRING` erscheinen. Sobald die Verbindung steht, erscheint `USB` unten in der Transportzeile.
-3. **Shift + Drop** bringt dich zurück zur normalen Field-Oberfläche. Mit **Metronom** kannst du die Verbindung zur App neu synchronisieren.
+1. Connect the OP-1 Field to the iPhone or iPad with a USB data cable and open RUN4. The OP-1 Field must be connected as a USB-MIDI device.
+2. Press **Shift + Drop** on the OP-1 Field. The controller may show `PAIRING` while it connects. Once connected, `USB` appears in the transport row.
+3. Press **Shift + Drop** to return to the OP-1 Field interface. Press **Metronome** to resync with RUN4.
 
-![RUN4 FIELD Help mit Öffnen, Verlassen, Reglern und USB-Neuverbindung](images/help-start.png)
+![RUN4 FIELD Help showing the open and exit shortcut, encoders, and USB resync](images/help-start.png)
 
-## Von der Seite zum Parameter
+## Pages and parameters
 
-Die Felder **K1–K4** entsprechen den vier Reglern von links nach rechts. Dreh den zugehörigen Regler, um einen Wert zu ändern. Mit **Shift** drehst du feiner.
+**K1–K4** correspond to the four encoders from left to right. Turn the matching encoder to change a value. Hold **Shift** to make finer adjustments.
 
-| Am OP-1 Field | In RUN4 |
+| On the OP-1 Field | In RUN4 |
 | --- | --- |
 | **T1 / T2 / T3 / T4** | Home / ENV / LFO / FX |
 | **Shift + T1 / T2 / T3 / T4** | Edit / GLO / ARP / SEQ |
-| **Blau gedrückt drehen** | Fokus wechseln |
-| **Ocker gedrückt drehen** | Spur wechseln |
-| **Grau gedrückt drehen** | Unterseite wechseln |
-| **T1 zweimal drücken** | Arbeitsbereiche öffnen |
-| **T2–T4 zweimal drücken** | Parameterliste der gewählten Seitengruppe öffnen |
-| **In einer Liste drehen** | Einträge durchgehen. **Blau klicken** wählt, **Drop** schließt |
+| **Press and turn Blue** | Change focus |
+| **Press and turn Ochre** | Change track |
+| **Press and turn Gray** | Change subpage |
+| **Press T1 twice** | Open the workspace browser |
+| **Press T2–T4 twice** | Open the parameter list for that page group |
+| **Turn an encoder in a list** | Browse items. Click **Blue** to select or press **Drop** to close |
 
-Welche Parameter und Unterseiten erscheinen, hängt vom geöffneten RUN4-Arbeitsbereich ab.
+The current workspace determines which parameters and subpages are available.
 
-![Auswahlliste für RUN4-Arbeitsbereiche](images/workspaces.png)
+![RUN4 workspace browser](images/workspaces.png)
 
-## Spielen, Transport und Aufnehmen
+## Playing, transport, and recording
 
-- **Keyboard** spielt die aktuelle RUN4-Spur. **Oktave − / +** schaltet die Oktave. Mit **Shift** wechselst du damit die Spur.
-- **PLAY / STOP** steuern den Transport der aktuellen RUN4-Ansicht.
-- **REC / Shift + REC** startet die Aufnahme bzw. Overdub in Ansichten, die das anbieten.
-- **Lift** macht die letzte RUN4-Änderung rückgängig.
-- **Tape** kann Wellenform, Loop, Playhead und fünf Pegel anzeigen. **Poly** und **TÓLF** zeigen den Piano Roll, sobald die App diese Ansicht öffnet.
+- The **keyboard** plays the current RUN4 track. **Octave − / +** changes the octave. Hold **Shift** to change tracks with those buttons.
+- **Play / Stop** controls the transport in the current RUN4 view.
+- **Rec / Shift + Rec** starts recording or overdubbing in views that support it.
+- **Lift** undoes the last RUN4 edit.
+- **Tape** can show the waveform, loop, playhead, and five level meters. **Poly** and **TÓLF** show the piano roll when RUN4 opens that view.
 
-![Piano Roll auf dem Field mit den Parametern der Poly-Seite](images/piano-roll.png)
+![Piano roll on the OP-1 Field with Poly parameters](images/piano-roll.png)
 
-## Hilfe und Fehlerbehebung
+## Help and troubleshooting
 
-Drücke **Help**, um die Kurzanleitung auf dem Field zu öffnen oder zu schließen. **T1–T4** oder **Blau drehen** wechseln zwischen Start, Pages, Play und Browse.
+Press **Help** to open or close the on-device guide. Press **T1–T4** or turn **Blue** to switch between Start, Pages, Play, and Browse.
 
-| Anzeige oder Verhalten | Was du prüfen kannst |
+| Display or behavior | What to check |
 | --- | --- |
-| **CONNECT USB MIDI** oder **OFFLINE** | USB-Datenkabel, Anschluss am iPhone oder iPad und den USB-MIDI-Betrieb des Field prüfen |
-| **WAITING FOR RUN4** oder **PAIRING** | RUN4 öffnen und **Metronom** am Field drücken |
-| **WAITING FOR PAGE** | In RUN4 eine Seite öffnen oder am Field **T1** für Home drücken |
-| **Shift + Drop** öffnet nichts | Nach dem Neustart im Installer prüfen, ob RUN4 FIELD unter den installierten Packs steht |
-| **Pack entfernen** | Im Open-Field-Installer neben RUN4 FIELD **Remove** wählen und am Field bestätigen |
+| **CONNECT USB MIDI** or **OFFLINE** | Check the USB data cable, the connection to the iPhone or iPad, and the OP-1 Field's USB-MIDI connection |
+| **WAITING FOR RUN4** or **PAIRING** | Open RUN4 and press **Metronome** on the OP-1 Field |
+| **WAITING FOR PAGE** | Open a page in RUN4 or press **T1** on the OP-1 Field for Home |
+| **Shift + Drop** does nothing | After restarting, check that RUN4 FIELD is listed among installed packs in the Open Field installer |
+| Remove the pack | Click **Remove** next to RUN4 FIELD in the Open Field installer and confirm on the OP-1 Field |
 
-**Teststand.** V4 wurde im Emulator mit USB-MIDI-Eingaben, Transport, Tape- und Piano-Roll-Ansicht sowie allen Help-Seiten geprüft. Die USB-Verbindung wurde mit V2 am physischen OP-1 Field bestätigt.
+Emulator tests cover USB-MIDI input, transport, the Tape and piano roll views, and every Help tab. USB connectivity was verified on a physical OP-1 Field with an earlier build.
